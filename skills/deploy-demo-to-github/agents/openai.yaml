@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Demo 部署"
+  short_description: "首次建仓发布静态 Demo，更新原网址与版本中心，核验上线并续接中断"
+  default_prompt: "使用 $deploy-demo-to-github 将指定的 Demo 发布到 GitHub Pages，并验证最终网址。"
